@@ -1,0 +1,24 @@
+{
+    "sonarlint.connectedMode.project": {
+        "connectionId": "vscode",
+        "projectKey": "KarelZe_tclf"
+    },
+    "cSpell.words": [
+        "allclose",
+        "CLNV",
+        "cooldown",
+        "dtypes",
+        "Grauer",
+        "ndarrays",
+        "numpy",
+        "pred",
+        "proba",
+        "pyproject",
+        "pytest",
+        "scikit",
+        "sklearn",
+        "tclf",
+        "tradesize",
+        "zensical"
+    ]
+}
